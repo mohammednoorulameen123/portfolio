@@ -1,0 +1,25 @@
+ html
+  {
+    background-color:  #CAE8E8;
+  }
+ 
+ body
+  {
+     .card 
+        {
+            border: 5px solid #070707;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            background-color: rgb(47, 107, 219);
+        }
+    }
+  
+        .footer-box {
+            background-color:rgb(34, 34, 128)
+            border: 3px solid #070707;
+            border-radius: 10px;
+            padding: 15px;
+        }
+        
+        
